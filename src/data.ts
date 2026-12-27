@@ -6,10 +6,10 @@
 export const profile = {
   name: "Aniket Ravindra Charjan",
   role: "AI Developer (Backend)",
-  current: "SWE — AI Products @ BrowserStack",
-  location: "Nagpur, India",
+  current: "Senior Member of Technical Staff @ HarkX",
+  location: "Bengaluru, India",
   summary:
-    "Experienced AI backend developer with 3.5+ years designing, building, and maintaining robust, scalable server-side systems, with a strong focus on performance optimization, code quality, and security. Currently building autonomous AI agents at BrowserStack.",
+    "Experienced AI backend developer with 4+ years designing, building, and maintaining robust, scalable server-side systems, with a strong focus on performance optimization, code quality, and security. Currently building the security data lake behind an AI SOC at HarkX, and working on autonomous threat exposure management (CTEM).",
   links: {
     portfolio: "https://aniket-charjan.vercel.app",
     github: "https://github.com/jason-bourne-gg",
@@ -20,22 +20,35 @@ export const profile = {
 
 export const experience = [
   {
+    role: "Senior Member of Technical Staff",
+    company: "HarkX",
+    period: "Sep 2026 — Present",
+    highlights: [
+      "Working on an autonomous threat exposure management (CTEM) system, designed to judge the real risk a threat poses to an organization and respond to it.",
+      "Build the security data lake behind an AI SOC: log collection, normalization, detections, and fast search.",
+      "Added 900+ detection rules, plus parsers, across cloud, identity, endpoint, SaaS and network sources — with tools to backtest rules, trial them silently and tune noisy ones.",
+      "Added threat intelligence matching as events arrive.",
+    ],
+    stack: ["ClickHouse", "Rust", "Python", "Docker", "Kubernetes"],
+  },
+  {
     role: "SWE — AI Products",
     company: "BrowserStack",
-    period: "Feb 2025 — Present",
+    period: "Feb 2025 — Sep 2026",
     highlights: [
       "Designed and shipped an autonomous AI agent that authors and executes end-to-end browser tests for enterprise web apps — planner-executor loop, Playwright tool-use via MCP, RAG over historical test artifacts, and live step-level observability.",
-      "Re-architected the inference layer from monolithic LLM calls to a tiered LLM → SLM → SDK routing pipeline: median response time cut ~90%, task-success accuracy lifted 20% → 60% → 80%, per-session cost down ~80% ($5 → <$1).",
-      "Built the enterprise integration surface — Salesforce SSO, RBAC, and cross-product hooks into Test Suites, Builds & Automate — plus structured tracing and eval gates that make agent behavior debuggable in production.",
+      "Re-architected the inference layer from monolithic LLM calls to a tiered LLM → SLM → SDK routing pipeline: median response time cut ~90%, task-success accuracy lifted 20% → 60% → 80%, per-session cost down ~80%.",
+      "Built the Salesforce side of it — OAuth flows for different types of accounts, metadata pipelines, predefined test steps, RBAC, and cross-product hooks into Test Suites, Builds & Automate — plus structured tracing and eval gates that make agent behavior debuggable in production.",
+      "Helped redesign the core Low-Code Automation product around AI agents and reach alpha within a month, covering architecture, features, testing and work across teams.",
     ],
     stack: ["Ruby on Rails", "Node.js", "TypeScript", "React", "LLMs/SLMs", "MCP", "BullMQ", "Redis", "MySQL", "Docker", "Kubernetes", "AWS"],
   },
   {
     role: "SDE-1 — Backend",
     company: "Sigmoid Analytics",
-    period: "Jan 2024 — Jan 2025",
+    period: "Jan 2024 — Feb 2025",
     highlights: [
-      "Core member of a three-person backend team digitizing the annual budgeting & auditing process for the world's largest soft-drink seller.",
+      "Core member of a three-person backend team digitizing the annual budgeting & auditing process for a global beverage company.",
       "Built a tool to allocate yearly budgets across ~70 tiers per brand using ML to optimize distribution from prior revenue and sales forecasts — bottlers across 22 countries upload expenses against these tiers.",
       "Delivered real-time analytics on KPIs previously unattainable: expense ageing, rejection rates, approval times, taxonomy adherence, and backdated-entry rates.",
     ],
@@ -115,10 +128,11 @@ export const projects = [
 
 /** Headline career metrics — quick, quotable facts. */
 export const highlights = [
-  { metric: "3.5+ years", detail: "backend & AI engineering experience" },
+  { metric: "4+ years", detail: "backend & AI engineering experience" },
   { metric: "~90%", detail: "median agent response-time reduction at BrowserStack" },
   { metric: "20% → 80%", detail: "agent task-success accuracy across three iterations" },
-  { metric: "~80%", detail: "per-session cost reduction ($5 → <$1)" },
+  { metric: "~80%", detail: "per-session cost reduction at BrowserStack" },
+  { metric: "900+", detail: "detection rules added at HarkX" },
   { metric: "370%", detail: "revenue lift from a performance-marketing tool" },
   { metric: "22 countries", detail: "covered by the global budgeting platform" },
   { metric: "25 sources", detail: "harmonized into a unified analytics schema" },
@@ -126,11 +140,11 @@ export const highlights = [
 
 export const skills = {
   "AI / ML": ["Agentic AI", "LLMs", "SLMs", "RAG systems", "Prompt Engineering", "Vector DBs", "MCP"],
-  Languages: ["Python", "JavaScript", "TypeScript", "C++"],
+  Languages: ["Python", "JavaScript", "TypeScript", "Rust", "C++"],
   Backend: ["Node.js", "FastAPI", "Flask", "Express.js", "Ruby on Rails", "Django"],
   "Infra / DevOps": ["Docker", "Kubernetes", "Kafka", "Redis", "BullMQ"],
   Cloud: ["AWS", "Azure", "GCP"],
-  "Data / Design": ["PostgreSQL", "MySQL", "HLD", "LLD"],
+  "Data / Design": ["ClickHouse", "PostgreSQL", "MySQL", "HLD", "LLD"],
 };
 
 export const education = [
@@ -141,11 +155,10 @@ export const education = [
 
 export const contact = {
   email: "aniketcharjan3@gmail.com",
-  phone: "+91 90212 94482",
   linkedin: "https://www.linkedin.com/in/aniket-charjan/",
   github: "https://github.com/jason-bourne-gg",
   portfolio: "https://aniket-charjan.vercel.app",
-  availability: "Open to roles and collaborations in AI / backend engineering.",
+  availability: "Not looking for a new role. Always happy to talk about data pipelines, security and AI agents.",
 };
 
 /** Assemble the entire resume as a single Markdown document. */
